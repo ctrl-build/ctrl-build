@@ -52,7 +52,7 @@ const fraunces = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ctrl-build.com'),
-  title: 'CTRL+BUILD | Bespoke Web Design & Development Agency',
+  title: 'CTRL+BUILD | Bespoke Web Design & Development',
   description: 'CTRL+BUILD is a design studio in Romania creating high-performance, bespoke websites. We practice Digital Discipline to build platforms that drive results.',
   keywords: 'bespoke web design, headless development agency, custom website design, web design Romania, agentie web design, UI/UX Romania, developare web, web design Craiova, Awwwards-winning studio',
   authors: [{ name: 'CTRL+BUILD' }],
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://ctrl-build.com',
     siteName: 'CTRL+BUILD',
-    title: 'CTRL+BUILD | Bespoke Web Design & Development Agency',
+    title: 'CTRL+BUILD | Bespoke Web Design & Development',
     description: 'CTRL+BUILD is a design studio in Romania creating high-performance, bespoke websites. We practice Digital Discipline to build platforms that drive results.',
     images: [
       {
@@ -90,7 +90,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'CTRL+BUILD | Bespoke Web Design & Development Agency',
+    title: 'CTRL+BUILD | Bespoke Web Design & Development',
     description: 'CTRL+BUILD is a design studio in Romania creating high-performance, bespoke websites. We practice Digital Discipline to build platforms that drive results.',
     images: ['/assets/images/og-image.jpg'],
   },
@@ -107,6 +107,18 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <style dangerouslySetInnerHTML={{
+          __html: `
+            *{margin:0;padding:0;box-sizing:border-box}
+            body{background:#fcfaf7;color:#020202;font-family:var(--font-syne),sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+            html{scroll-behavior:smooth}
+            @font-face{font-family:'Syne';src:url('/assets/fonts/Syne-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+            @font-face{font-family:'Syne';src:url('/assets/fonts/Syne-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+            @font-face{font-family:'Fraunces';src:url('/assets/fonts/Fraunces_72pt-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+            @font-face{font-family:'Fraunces';src:url('/assets/fonts/Fraunces_72pt-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+            :root{--font-syne:'Syne',sans-serif;--font-fraunces:'Fraunces',serif}
+          `
+        }} />
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
         <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
