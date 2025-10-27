@@ -36,7 +36,7 @@ export default function IpowerCaseStudy() {
     ],
     testimonial: 'CTRL+BUILD delivered a platform that perfectly captures our technical expertise while making it accessible to our clients.',
     nextProject: 'GAPLENS',
-    website: 'https://ipower.com.lb'
+    website: 'https://ipower-9xk.pages.dev/'
   };
 
   useEffect(() => {
